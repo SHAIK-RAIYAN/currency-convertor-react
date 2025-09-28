@@ -2,7 +2,7 @@
 
 Welcome to **Currency Converter**—a sleek React app that lets you convert currencies worldwide in real-time! 🌍 Built with **React**, **TailwindCSS**, and **FontAwesome**, this app combines a modern UI with live exchange rates and dynamic country flags. Perfect for travelers, finance enthusiasts, or anyone curious about global money! 💰✈️
 
-![Currency Converter Screenshot](https://github.com/user-attachments/assets/CC)
+![Currency Converter Screenshot](https://github.com/src/assets/CC.png)
 
 ---
 
